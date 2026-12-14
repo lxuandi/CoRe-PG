@@ -1,0 +1,42 @@
+{
+  "predicted_facts": [
+    {
+      "id": "p1",
+      "statement": "Register request"
+    },
+    {
+      "id": "p2",
+      "statement": "Archive request if complete"
+    }
+  ],
+  "target_facts": [
+    {
+      "id": "t1",
+      "statement": "Register request"
+    },
+    {
+      "id": "t2",
+      "statement": "Archive request if complete"
+    },
+    {
+      "id": "t3",
+      "statement": "Request details if incomplete"
+    }
+  ],
+  "audit": [
+    {
+      "id": "p1",
+      "decision": "supported",
+      "covers": [
+        "t1"
+      ]
+    },
+    {
+      "id": "p2",
+      "decision": "supported",
+      "covers": [
+        "t2"
+      ]
+    }
+  ]
+}

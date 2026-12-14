@@ -1,0 +1,51 @@
+{
+  "input": "Register the request. If it is complete, archive the request. Otherwise, request details and end the process.",
+  "target": {
+    "prg": {
+      "actions": [
+        "Register request",
+        "Archive request",
+        "Request details"
+      ],
+      "gateways": [
+        "XOR1"
+      ],
+      "conditions": [
+        "complete",
+        "incomplete"
+      ],
+      "edges": [
+        [
+          "Start",
+          "Register request"
+        ],
+        [
+          "Register request",
+          "XOR1"
+        ],
+        [
+          "XOR1",
+          "Archive request"
+        ],
+        [
+          "XOR1",
+          "Request details"
+        ],
+        [
+          "Archive request",
+          "End"
+        ],
+        [
+          "Request details",
+          "End"
+        ]
+      ],
+      "structure": {
+        "loops": 0,
+        "branches": 1,
+        "parallel": 0
+      }
+    },
+    "org": "Start -> Register request -> XOR1\nXOR1 -> (complete) Archive request -> End\nXOR1 -> (incomplete) Request details -> End"
+  }
+}

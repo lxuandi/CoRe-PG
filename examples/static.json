@@ -1,0 +1,88 @@
+{
+  "id": "toy-static",
+  "source": "Register the request. If it is complete, archive the request. Otherwise, request details and end the process.",
+  "reference_graph": {
+    "nodes": [
+      {
+        "id": "s",
+        "key": "s",
+        "kind": "start",
+        "label": "",
+        "actor": ""
+      },
+      {
+        "id": "r",
+        "key": "r",
+        "kind": "action",
+        "label": "Register request",
+        "actor": ""
+      },
+      {
+        "id": "x",
+        "key": "x",
+        "kind": "xor",
+        "label": "",
+        "actor": ""
+      },
+      {
+        "id": "a",
+        "key": "a",
+        "kind": "action",
+        "label": "Archive request",
+        "actor": ""
+      },
+      {
+        "id": "m",
+        "key": "m",
+        "kind": "action",
+        "label": "Request details",
+        "actor": ""
+      },
+      {
+        "id": "e",
+        "key": "e",
+        "kind": "end",
+        "label": "",
+        "actor": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "s",
+        "target": "r",
+        "kind": "sequence",
+        "condition": ""
+      },
+      {
+        "source": "r",
+        "target": "x",
+        "kind": "sequence",
+        "condition": ""
+      },
+      {
+        "source": "x",
+        "target": "a",
+        "kind": "sequence",
+        "condition": "complete"
+      },
+      {
+        "source": "x",
+        "target": "m",
+        "kind": "sequence",
+        "condition": "incomplete"
+      },
+      {
+        "source": "a",
+        "target": "e",
+        "kind": "sequence",
+        "condition": ""
+      },
+      {
+        "source": "m",
+        "target": "e",
+        "kind": "sequence",
+        "condition": ""
+      }
+    ]
+  }
+}

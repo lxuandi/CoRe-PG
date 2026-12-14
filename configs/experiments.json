@@ -1,0 +1,18 @@
+{
+  "baseline": "sft",
+  "grpo_modes": [
+    "full",
+    "prg_only",
+    "org_only",
+    "full_minus_action",
+    "full_minus_edge",
+    "full_minus_condition",
+    "full_minus_structure",
+    "full_minus_org_faithfulness",
+    "full_minus_org_correctness",
+    "full_minus_org_complexity",
+    "full_minus_org_readability",
+    "full_minus_org_start_end",
+    "full_minus_format"
+  ]
+}
