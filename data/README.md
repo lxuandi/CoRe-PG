@@ -1,6 +1,6 @@
 # Data formats
 
-The repository includes synthetic fixtures only. Place local inputs in this directory, which Git ignores apart from this guide.
+The [study evaluation data](../evaluation_data/README.md) and [synthetic examples](../examples/README.md) are stored separately. Place local inputs in this directory, which Git ignores apart from this guide.
 
 ## Generator inputs
 
@@ -41,4 +41,4 @@ Generation reads the source texts and requested views. Reference graphs enter on
 
 ## Access and distribution
 
-The release omits the study's selected static examples, edited requirement pairs, annotation files, scores, cached requests, original datasets and checkpoints. Upstream projects describe their own resources. Consult the terms for each dataset and model before redistributing derivatives.
+The [evaluation data](../evaluation_data/README.md) include the selected static examples, edited pairs, paired reference annotations, aggregate results and individual CoRe-PG quality ratings. Refer to [sources and reuse](../evaluation_data/SOURCES.md) for attribution and terms. Obtain the full upstream datasets and base model weights separately. Trained checkpoints, raw generations and private review logs are outside this release.
